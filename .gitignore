@@ -1,45 +1,25 @@
 # Java / Maven
 core-service-java/target/
-target/
 *.class
 *.jar
-*.war
-
-# STS / Eclipse (Spring Tool Suite)
-.metadata/
-.settings/
-.project
-.classpath
-.factorypath
-.springBeans
-*.sts4-cache
 
 # .NET
 finance-service-dotnet/bin/
 finance-service-dotnet/obj/
-bin/
-obj/
 
 # React / Node
-front-end-react/node_modules/
-front-end-react/dist/
-node_modules/
-dist/
+frontend-react/node_modules/
+frontend-react/dist/
 
-# Secrets & local config
+# Secrets & uploads
 .env
 *.local
-application-local.properties
-application-local.yml
-appsettings.Development.json
-
-# Uploads & generated files
 uploads/
 invoices/
+appsettings.Development.json
 
 # IDEs / OS
 .idea/
 .vscode/
 .vs/
 .DS_Store
-Thumbs.db
