@@ -1,0 +1,16 @@
+
+
+
+
+package com.kisangear.userservice.repository;
+
+import java.util.List;
+
+import org.springframework.data.jpa.repository.JpaRepository;
+
+import com.kisangear.userservice.entity.Address;
+
+public interface AddressRepository extends JpaRepository<Address, Long> {
+	List<Address> findByUserId(Long userId);
+
+}
